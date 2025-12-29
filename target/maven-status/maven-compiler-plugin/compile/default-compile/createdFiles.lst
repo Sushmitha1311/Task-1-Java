@@ -1,0 +1,5 @@
+com\ainexus\userapp\model\User.class
+com\ainexus\userapp\repository\UserRepository.class
+com\ainexus\userapp\service\UserService.class
+com\ainexus\userapp\Application.class
+com\ainexus\userapp\controller\UserController.class
